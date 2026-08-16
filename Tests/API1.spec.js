@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 // first get program
 
-test('Get Request', async ({ request }) => {
+test('Get Request 123', async ({ request }) => {
 
 
     const response = await request.get('https://reqres.in/api/users/2');

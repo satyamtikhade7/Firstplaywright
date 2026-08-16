@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('GET Request with Headers', async ({ request }) => {
+test('GET Request with Headers 12321sdsds', async ({ request }) => {
 
     const response = await request.get('https://reqres.in/api/users/2', {
         headers: {
