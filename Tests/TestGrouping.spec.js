@@ -14,7 +14,7 @@ test.describe('Playwright Test Annotations Demo', () => {
     });
 
     // Test 2 - Runs only this test
-    test.only('Facebook Test', async ({ page }) => {
+    test('Facebook Test', async ({ page }) => {
 
         await page.goto('https://www.facebook.com');
 
